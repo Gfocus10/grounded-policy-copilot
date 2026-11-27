@@ -18,6 +18,9 @@ class Settings(BaseSettings):
 
     gemini_api_key: SecretStr
     data_dir: Path = PROJECT_ROOT / "data"
+    embedding_model: str = "gemini-embedding-001"
+    generation_model: str = "gemini-3.5-flash-lite"
+    embedding_batch_size: int = 16
 
     @property
     def raw_dir(self) -> Path:
