@@ -1,0 +1,58 @@
+{
+    "documents": [
+        {
+            "file": "attendance_v4.1_2021.pdf",
+            "topic": "attendance",
+            "publisher": "Western Australia Department of Education",
+            "source_url": "https://www.education.wa.edu.au/dl/o4od2p7",
+            "parts": {
+                "policy": {
+                    "title": "Student Attendance in Public Schools Policy",
+                    "version": "4.1",
+                    "effective_date": "2021-07-19"
+                },
+                "procedures": {
+                    "title": "Student Attendance in Public Schools Procedures",
+                    "version": "4.3",
+                    "effective_date": "2021-07-19"
+                }
+            }
+        },
+        {
+            "file": "attendance_v5.0_2026.pdf",
+            "topic": "attendance",
+            "publisher": "Western Australia Department of Education",
+            "source_url": "https://www.education.wa.edu.au/dl/jkeev8ko",
+            "parts": {
+                "policy": {
+                    "title": "Student Attendance in Public Schools Policy",
+                    "version": "5.0",
+                    "effective_date": "2026-09-08"
+                },
+                "procedures": {
+                    "title": "Student Attendance in Public Schools Procedures",
+                    "version": "5.0",
+                    "effective_date": "2026-09-08"
+                }
+            }
+        },
+        {
+            "file": "behaviour_v3.0_2023.pdf",
+            "topic": "behaviour",
+            "publisher": "Western Australia Department of Education",
+            "source_url": "https://education.wa.edu.au/dl/x2qe80z",
+            "parts": {
+                "policy": {
+                    "title": "Student Behaviour in Public Schools Policy",
+                    "version": "3.0",
+                    "effective_date": "2023-07-17"
+                },
+                "procedures": {
+                    "title": "Student Behaviour in Public Schools Procedures",
+                    "version": "3.0",
+                    "effective_date": "2023-07-17"
+                }
+            }
+        }
+    ]
+}

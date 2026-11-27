@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 index/
+data/extracted/
+data/chunks/
+*.egg-info/
