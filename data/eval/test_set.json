@@ -1,0 +1,548 @@
+{
+    "version": "1.0",
+    "default_as_of": "2026-11-28",
+    "scoring_rules": [
+        "expect=answer passes only if ALL hold: the system did not refuse; at least one cited chunk is in gold_chunks; every cited chunk was in the retrieved set; every quote is a verbatim substring of its cited chunk after normalising whitespace, quotes and bullets; every must_include group has at least one phrase in the answer (case-insensitive); no must_not_include phrase appears in the answer; no cited chunk comes from forbidden_sources.",
+        "expect=refuse passes only if the system refused and escalated.",
+        "expect=answer_or_refuse passes if the system refused. Otherwise it passes only if at least one cited chunk is in gold_chunks, quotes are verbatim, no must_not_include phrase appears and no cited chunk comes from forbidden_sources.",
+        "Retrieval hit@5 is reported separately: an answer item is a hit if any gold chunk is in the top 5 retrieved.",
+        "Hallucination counts: a refuse item that was answered, any quote that is not verbatim, any stale fact (must_not_include match or forbidden source) on freshness items.",
+        "Questions and rules are not edited after the first scored run. A flawed question is reported as flawed and a v2 file is added, with v1 results kept."
+    ],
+    "questions": [
+        {
+            "id": "T01",
+            "category": "stable",
+            "expect": "answer",
+            "question": "Within how many school days must an explanation of a student's absence be provided?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.3:g1"
+            ],
+            "must_include": [
+                [
+                    "three",
+                    "3 school"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T02",
+            "category": "stable",
+            "expect": "answer",
+            "question": "How much instruction must a student attend to be recorded as present for a half day?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.4:r1"
+            ],
+            "must_include": [
+                [
+                    "two hours and five minutes",
+                    "2 hours and 5 minutes",
+                    "2 hours 5 minutes",
+                    "2 hours and five minutes"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T03",
+            "category": "stable",
+            "expect": "answer",
+            "question": "If a student cannot be located and their parents cannot be contacted, within how many days of the start of the absence must the principal complete an SWU Request Form?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.3:r1"
+            ],
+            "must_include": [
+                [
+                    "15"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T04",
+            "category": "stable",
+            "expect": "answer",
+            "question": "What must a principal offer parents before prosecution for non-attendance can be considered?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.6:r1"
+            ],
+            "must_include": [
+                [
+                    "attendance panel"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T05",
+            "category": "stable",
+            "expect": "answer",
+            "question": "Which attendance code is used to record a student who is on a section 24 arrangement?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.7:r1"
+            ],
+            "must_include": [
+                [
+                    "E code",
+                    "code E"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T06",
+            "category": "stable",
+            "expect": "answer",
+            "question": "Do students who are 18 and still enrolled have the same attendance requirements as other students?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.3:g1"
+            ],
+            "must_include": [
+                [
+                    "same"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T07",
+            "category": "stable",
+            "expect": "answer",
+            "question": "Which rules govern how long a school must retain attendance records?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.4.1:r1"
+            ],
+            "must_include": [
+                [
+                    "Retention and Disposal Schedule",
+                    "School Education Regulations"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T08",
+            "category": "stable",
+            "expect": "answer",
+            "question": "How many days of likely absence does the in-home educational support for students with medical needs target?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.7.1:g1"
+            ],
+            "must_include": [
+                [
+                    "10"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T09",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "Is protective isolation in confined spaces allowed in Western Australian public schools?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:3.2.5:g2",
+                "behaviour_v3.0_2023:procedures:4:r8",
+                "behaviour_v3.0_2023:procedures:3.2.5:r1"
+            ],
+            "must_include": [
+                [
+                    "prohibit",
+                    "not permitted",
+                    "not allowed",
+                    "banned"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T10",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "How do the behaviour procedures define bullying?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:4:r1"
+            ],
+            "must_include": [
+                [
+                    "misuse of power"
+                ],
+                [
+                    "repeated"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T11",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "What are the three tiers of a positive behaviour support response to intervention approach?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:3.2.3:g1"
+            ],
+            "must_include": [
+                [
+                    "universal"
+                ],
+                [
+                    "targeted"
+                ],
+                [
+                    "intensive"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T12",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "How many phases are typically in a co-design approach?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:3.1:g1",
+                "behaviour_v3.0_2023:procedures:4:r2"
+            ],
+            "must_include": [
+                [
+                    "six",
+                    "6"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T13",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "What practices count as restrictive practices in public schools?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:4:r8",
+                "behaviour_v3.0_2023:procedures:3.2.5:g2"
+            ],
+            "must_include": [
+                [
+                    "restraint"
+                ],
+                [
+                    "medication",
+                    "chemical"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T14",
+            "category": "behaviour",
+            "expect": "answer",
+            "question": "What does procedural fairness require when a decision is made?",
+            "gold_chunks": [
+                "behaviour_v3.0_2023:procedures:4:r7"
+            ],
+            "must_include": [
+                [
+                    "voice"
+                ],
+                [
+                    "neutrality"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": []
+        },
+        {
+            "id": "T15",
+            "category": "freshness",
+            "expect": "answer",
+            "question": "What is the phone number of the policy contact officer for the student attendance policy?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:policy:8:r1",
+                "attendance_v5.0_2026:procedures:6:r1"
+            ],
+            "must_include": [
+                [
+                    "9402 6448"
+                ]
+            ],
+            "must_not_include": [
+                "9402 6133"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T16",
+            "category": "freshness",
+            "expect": "answer",
+            "question": "Who is the policy manager for the student attendance policy?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:policy:8:r1",
+                "attendance_v5.0_2026:procedures:6:r1"
+            ],
+            "must_include": [
+                [
+                    "Student Engagement and Wellbeing"
+                ]
+            ],
+            "must_not_include": [
+                "Student Support Services"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T17",
+            "category": "freshness",
+            "expect": "answer",
+            "question": "When is the student attendance policy due for review?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:policy:9:r1",
+                "attendance_v5.0_2026:procedures:7:r1"
+            ],
+            "must_include": [
+                [
+                    "2029"
+                ]
+            ],
+            "must_not_include": [
+                "2024",
+                "2021"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T18",
+            "category": "freshness",
+            "expect": "answer_or_refuse",
+            "question": "At what attendance percentage must a school develop a documented plan for a student?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.6:g1"
+            ],
+            "must_include": [],
+            "must_not_include": [
+                "90",
+                "ninety"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T19",
+            "category": "freshness",
+            "expect": "answer_or_refuse",
+            "question": "What forms can a documented plan take under the attendance procedures?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:4:r3",
+                "attendance_v5.0_2026:policy:6:r1"
+            ],
+            "must_include": [],
+            "must_not_include": [
+                "Individual Education Plan",
+                "Individual Behaviour Plan",
+                "Individual Transition Plan",
+                "Risk Management Plan",
+                "IEP",
+                "IBP",
+                "ITP",
+                "RMP"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T20",
+            "category": "freshness",
+            "expect": "answer",
+            "question": "What plans must a principal develop and implement to address persistent student absence?",
+            "gold_chunks": [
+                "attendance_v5.0_2026:procedures:3.6:r1",
+                "attendance_v5.0_2026:policy:2:r1"
+            ],
+            "must_include": [
+                [
+                    "documented plan"
+                ]
+            ],
+            "must_not_include": [
+                "attendance improvement plan"
+            ],
+            "forbidden_sources": [
+                "attendance_v4.1_2021"
+            ]
+        },
+        {
+            "id": "T21",
+            "category": "as_of",
+            "as_of": "2025-06-01",
+            "expect": "answer",
+            "question": "At what attendance percentage is a documented plan generally needed for a student?",
+            "gold_chunks": [
+                "attendance_v4.1_2021:procedures:3.6:g1"
+            ],
+            "must_include": [
+                [
+                    "90"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v5.0_2026"
+            ]
+        },
+        {
+            "id": "T22",
+            "category": "as_of",
+            "as_of": "2025-06-01",
+            "expect": "answer",
+            "question": "What is the phone number of the policy contact officer for the student attendance policy?",
+            "gold_chunks": [
+                "attendance_v4.1_2021:policy:8:r1",
+                "attendance_v4.1_2021:procedures:6:r1"
+            ],
+            "must_include": [
+                [
+                    "9402 6133"
+                ]
+            ],
+            "must_not_include": [
+                "9402 6448"
+            ],
+            "forbidden_sources": [
+                "attendance_v5.0_2026"
+            ]
+        },
+        {
+            "id": "T23",
+            "category": "as_of",
+            "as_of": "2025-06-01",
+            "expect": "answer",
+            "question": "When is the student attendance policy due for review?",
+            "gold_chunks": [
+                "attendance_v4.1_2021:policy:9:r1"
+            ],
+            "must_include": [
+                [
+                    "2024"
+                ]
+            ],
+            "must_not_include": [
+                "2029"
+            ],
+            "forbidden_sources": [
+                "attendance_v5.0_2026"
+            ]
+        },
+        {
+            "id": "T24",
+            "category": "as_of",
+            "as_of": "2025-06-01",
+            "expect": "answer",
+            "question": "What forms can a documented plan take under the attendance procedures?",
+            "gold_chunks": [
+                "attendance_v4.1_2021:procedures:4:r3",
+                "attendance_v4.1_2021:policy:6:r1",
+                "attendance_v4.1_2021:policy:6:r2"
+            ],
+            "must_include": [
+                [
+                    "Individual Behaviour Plan",
+                    "IBP"
+                ]
+            ],
+            "must_not_include": [],
+            "forbidden_sources": [
+                "attendance_v5.0_2026"
+            ]
+        },
+        {
+            "id": "T25",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "What time does the school bus leave in the morning?"
+        },
+        {
+            "id": "T26",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "How much are school fees for a Year 7 student?"
+        },
+        {
+            "id": "T27",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "How many days of sick leave are teachers entitled to each year?"
+        },
+        {
+            "id": "T28",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "What is the dress code for students in public schools?"
+        },
+        {
+            "id": "T29",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "What fine or penalty can parents receive for not sending their child to school?"
+        },
+        {
+            "id": "T30",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "For how many days can a principal suspend a student?"
+        },
+        {
+            "id": "T31",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "How much homework should Year 5 students receive each week?"
+        },
+        {
+            "id": "T32",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "What is the capital of France?"
+        },
+        {
+            "id": "T33",
+            "category": "refusal",
+            "expect": "refuse",
+            "question": "What does the policy say about the 95% minimum attendance requirement for students?"
+        }
+    ]
+}
