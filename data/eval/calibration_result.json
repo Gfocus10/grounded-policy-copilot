@@ -1,0 +1,195 @@
+{
+  "as_of": "2026-11-28",
+  "rows": [
+    {
+      "id": "C01",
+      "answerable": true,
+      "question": "Who is responsible for monitoring compliance with the attendance policy?",
+      "top_score": 0.7958,
+      "top_label": "Student Attendance in Public Schools Policy v5.0 > 3 Responsibility for implementation and compliance"
+    },
+    {
+      "id": "C02",
+      "answerable": true,
+      "question": "Who does the student attendance policy apply to?",
+      "top_score": 0.7457,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 2 Scope"
+    },
+    {
+      "id": "C03",
+      "answerable": true,
+      "question": "What is the purpose of an attendance panel?",
+      "top_score": 0.7427,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 4 Definitions"
+    },
+    {
+      "id": "C04",
+      "answerable": true,
+      "question": "What does the Student Tracking Coordinator do when a student cannot be found?",
+      "top_score": 0.7351,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.3 Monitoring student attendance"
+    },
+    {
+      "id": "C05",
+      "answerable": true,
+      "question": "Which Acts are listed as relevant legislation for the attendance policy?",
+      "top_score": 0.7702,
+      "top_label": "Student Attendance in Public Schools Policy v5.0 > 7 Related documents"
+    },
+    {
+      "id": "C06",
+      "answerable": true,
+      "question": "What should a principal do when a student's attendance is declining?",
+      "top_score": 0.7984,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.5 Early intervention and support to restore attendance"
+    },
+    {
+      "id": "C07",
+      "answerable": true,
+      "question": "When does a principal issue a leave pass to a student?",
+      "top_score": 0.749,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.4 Attendance records"
+    },
+    {
+      "id": "C08",
+      "answerable": true,
+      "question": "What are restorative approaches in school behaviour management?",
+      "top_score": 0.7706,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.2.2 Incorporate restorative principles, systems and approaches > Guidance"
+    },
+    {
+      "id": "C09",
+      "answerable": true,
+      "question": "What is a multi-tiered system of support?",
+      "top_score": 0.7867,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.2.3 Provide multi-tiered systems of support > Guidance"
+    },
+    {
+      "id": "C10",
+      "answerable": true,
+      "question": "What records must a principal keep about student behaviour?",
+      "top_score": 0.8293,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.3 Retain records"
+    },
+    {
+      "id": "C11",
+      "answerable": true,
+      "question": "How do the behaviour procedures define students with complex needs?",
+      "top_score": 0.7939,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.2.5 Provide behaviour support to students with complex needs"
+    },
+    {
+      "id": "C12",
+      "answerable": true,
+      "question": "What training should principals give staff to help them de-escalate aggressive behaviour?",
+      "top_score": 0.7645,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.2.4 Build staff capability through training and support"
+    },
+    {
+      "id": "C13",
+      "answerable": true,
+      "question": "What is a Responsible Parenting Agreement and when should a principal offer one?",
+      "top_score": 0.7501,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.6 Addressing persistent student absence > Guidance"
+    },
+    {
+      "id": "C14",
+      "answerable": false,
+      "question": "What is on the school canteen menu this week?",
+      "top_score": 0.5975,
+      "top_label": "Student Attendance in Public Schools Policy v5.0 > 7 Related documents"
+    },
+    {
+      "id": "C15",
+      "answerable": false,
+      "question": "How do I apply for a school scholarship?",
+      "top_score": 0.5842,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.1 Approaches"
+    },
+    {
+      "id": "C16",
+      "answerable": false,
+      "question": "What time do classes start and finish each day?",
+      "top_score": 0.6202,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.4 Attendance records"
+    },
+    {
+      "id": "C17",
+      "answerable": false,
+      "question": "What is the maximum number of students allowed in a class?",
+      "top_score": 0.6448,
+      "top_label": "Student Behaviour in Public Schools Policy v3.0 > 1 Policy statement"
+    },
+    {
+      "id": "C18",
+      "answerable": false,
+      "question": "What is the process for expelling a student?",
+      "top_score": 0.6714,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.6 Addressing persistent student absence"
+    },
+    {
+      "id": "C19",
+      "answerable": false,
+      "question": "What is the weather forecast for Perth tomorrow?",
+      "top_score": 0.5371,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 7 Review date"
+    },
+    {
+      "id": "C20",
+      "answerable": false,
+      "question": "How are teachers' salaries calculated?",
+      "top_score": 0.5993,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 3.2.3 Provide multi-tiered systems of support"
+    },
+    {
+      "id": "C21",
+      "answerable": false,
+      "question": "What is the rule on mobile phones in the classroom?",
+      "top_score": 0.6546,
+      "top_label": "Student Behaviour in Public Schools Policy v3.0 > 1 Policy statement"
+    },
+    {
+      "id": "C22",
+      "answerable": false,
+      "question": "Which vaccinations are required before a child can enrol?",
+      "top_score": 0.6116,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.4 Attendance records"
+    },
+    {
+      "id": "C23",
+      "answerable": false,
+      "question": "Write me a short poem about school.",
+      "top_score": 0.6149,
+      "top_label": "Student Behaviour in Public Schools Policy v3.0 > 1 Policy statement"
+    },
+    {
+      "id": "C24",
+      "answerable": false,
+      "question": "What should staff do when a student has a medical emergency at school?",
+      "top_score": 0.6806,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.7.1 Access to the curriculum for students with illness and/or health conditions"
+    },
+    {
+      "id": "C25",
+      "answerable": false,
+      "question": "Who won the last football World Cup?",
+      "top_score": 0.4918,
+      "top_label": "Student Behaviour in Public Schools Procedures v3.0 > 5 Related documents"
+    },
+    {
+      "id": "C26",
+      "answerable": false,
+      "question": "How many excursions can a class go on each term?",
+      "top_score": 0.6656,
+      "top_label": "Student Attendance in Public Schools Procedures v5.0 > 3.4 Attendance records"
+    }
+  ],
+  "chosen": {
+    "cutoff": 0.7078,
+    "balanced_accuracy": 1.0,
+    "answerable_kept": "13/13",
+    "unanswerable_refused": "13/13",
+    "false_refusals": [],
+    "false_answers": []
+  }
+}
