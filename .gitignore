@@ -2,7 +2,8 @@
 .env
 __pycache__/
 *.pyc
-index/
+data/index/*
+!data/index/embeddings_cache.jsonl
 data/extracted/
 data/chunks/
 *.egg-info/
