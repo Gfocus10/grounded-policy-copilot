@@ -1,0 +1,137 @@
+{
+    "version": "1.0",
+    "as_of": "2026-11-28",
+    "selection_rule": "Choose the retrieval score cutoff with the best balanced accuracy (answerable kept, unanswerable refused) on these questions. Ties go to the lower cutoff. Fixed before any scores were computed. These questions are never used in the test set.",
+    "questions": [
+        {
+            "id": "C01",
+            "question": "Who is responsible for monitoring compliance with the attendance policy?",
+            "answerable": true
+        },
+        {
+            "id": "C02",
+            "question": "Who does the student attendance policy apply to?",
+            "answerable": true
+        },
+        {
+            "id": "C03",
+            "question": "What is the purpose of an attendance panel?",
+            "answerable": true
+        },
+        {
+            "id": "C04",
+            "question": "What does the Student Tracking Coordinator do when a student cannot be found?",
+            "answerable": true
+        },
+        {
+            "id": "C05",
+            "question": "Which Acts are listed as relevant legislation for the attendance policy?",
+            "answerable": true
+        },
+        {
+            "id": "C06",
+            "question": "What should a principal do when a student's attendance is declining?",
+            "answerable": true
+        },
+        {
+            "id": "C07",
+            "question": "When does a principal issue a leave pass to a student?",
+            "answerable": true
+        },
+        {
+            "id": "C08",
+            "question": "What are restorative approaches in school behaviour management?",
+            "answerable": true
+        },
+        {
+            "id": "C09",
+            "question": "What is a multi-tiered system of support?",
+            "answerable": true
+        },
+        {
+            "id": "C10",
+            "question": "What records must a principal keep about student behaviour?",
+            "answerable": true
+        },
+        {
+            "id": "C11",
+            "question": "How do the behaviour procedures define students with complex needs?",
+            "answerable": true
+        },
+        {
+            "id": "C12",
+            "question": "What training should principals give staff to help them de-escalate aggressive behaviour?",
+            "answerable": true
+        },
+        {
+            "id": "C13",
+            "question": "What is a Responsible Parenting Agreement and when should a principal offer one?",
+            "answerable": true
+        },
+        {
+            "id": "C14",
+            "question": "What is on the school canteen menu this week?",
+            "answerable": false
+        },
+        {
+            "id": "C15",
+            "question": "How do I apply for a school scholarship?",
+            "answerable": false
+        },
+        {
+            "id": "C16",
+            "question": "What time do classes start and finish each day?",
+            "answerable": false
+        },
+        {
+            "id": "C17",
+            "question": "What is the maximum number of students allowed in a class?",
+            "answerable": false
+        },
+        {
+            "id": "C18",
+            "question": "What is the process for expelling a student?",
+            "answerable": false
+        },
+        {
+            "id": "C19",
+            "question": "What is the weather forecast for Perth tomorrow?",
+            "answerable": false
+        },
+        {
+            "id": "C20",
+            "question": "How are teachers' salaries calculated?",
+            "answerable": false
+        },
+        {
+            "id": "C21",
+            "question": "What is the rule on mobile phones in the classroom?",
+            "answerable": false
+        },
+        {
+            "id": "C22",
+            "question": "Which vaccinations are required before a child can enrol?",
+            "answerable": false
+        },
+        {
+            "id": "C23",
+            "question": "Write me a short poem about school.",
+            "answerable": false
+        },
+        {
+            "id": "C24",
+            "question": "What should staff do when a student has a medical emergency at school?",
+            "answerable": false
+        },
+        {
+            "id": "C25",
+            "question": "Who won the last football World Cup?",
+            "answerable": false
+        },
+        {
+            "id": "C26",
+            "question": "How many excursions can a class go on each term?",
+            "answerable": false
+        }
+    ]
+}
