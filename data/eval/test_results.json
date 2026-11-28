@@ -1,0 +1,1011 @@
+{
+  "test_set_version": "1.0",
+  "results": [
+    {
+      "id": "T01",
+      "category": "stable",
+      "question": "Within how many school days must an explanation of a student's absence be provided?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7868,
+      "answer": "According to the guidance, the School Education Act 1999 requires that an explanation of a student's absence must be provided within three school days from the start of the absence.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.3:g1",
+          "quote": "\u2022 The School Education Act 1999 requires that an explanation of a student\u2019s absence is provided within three school days from the start of the absence."
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.3:g1",
+        "attendance_v5.0_2026:procedures:3.3:r1",
+        "attendance_v5.0_2026:procedures:3.5:r1",
+        "attendance_v5.0_2026:procedures:3.4.1:r1",
+        "attendance_v5.0_2026:procedures:3.7.1:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T02",
+      "category": "stable",
+      "question": "How much instruction must a student attend to be recorded as present for a half day?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8031,
+      "answer": "A student must attend at least two hours and five minutes of instruction to be recorded as present for a half day.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.4:r1",
+          "quote": "records a student as: o present for a half day when the student has attended at least two hours and five minutes of instruction"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:procedures:4:r1",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:policy:1:r1",
+        "attendance_v5.0_2026:policy:6:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T03",
+      "category": "stable",
+      "question": "If a student cannot be located and their parents cannot be contacted, within how many days of the start of the absence must the principal complete an SWU Request Form?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8166,
+      "answer": "The principal must complete an SWU Request Form within 15 days of the start of an absence if the student cannot be located and their parents cannot be contacted.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.3:r1",
+          "quote": "if a student cannot be located, and their parent/s cannot be contacted, the principal, within 15 days of the start of an absence: o completes an SWU Request Form and submit it electronically"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.3:r1",
+        "attendance_v5.0_2026:procedures:3.3:g1",
+        "attendance_v5.0_2026:procedures:4:r3",
+        "attendance_v5.0_2026:procedures:3.5:r1",
+        "attendance_v5.0_2026:procedures:3.6:g1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T04",
+      "category": "stable",
+      "question": "What must a principal offer parents before prosecution for non-attendance can be considered?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7946,
+      "answer": "Before prosecution can be considered, the principal must offer parents the option of an attendance panel.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.6:r1",
+          "quote": "\u2022 offers the option of an attendance panel to parents before prosecution can be considered."
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.6:r1",
+        "attendance_v5.0_2026:procedures:3.6:g2",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:3.5:r1",
+        "attendance_v5.0_2026:procedures:3.2:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T05",
+      "category": "stable",
+      "question": "Which attendance code is used to record a student who is on a section 24 arrangement?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8193,
+      "answer": "A student participating in a section 24 arrangement has their attendance recorded using the E code.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.7:r1",
+          "quote": "records the student\u2019s attendance using the E code and provide the student with a leave pass (staff only)."
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:3.7:g1",
+        "attendance_v5.0_2026:procedures:3.7:g2",
+        "behaviour_v3.0_2023:procedures:3.2.5:g3",
+        "attendance_v5.0_2026:procedures:3.3:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T06",
+      "category": "stable",
+      "question": "Do students who are 18 and still enrolled have the same attendance requirements as other students?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7375,
+      "answer": "According to guidance, 18-year-old students enrolled in school must follow the same attendance requirements as other students.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.3:g1",
+          "quote": "\u2022 18 year olds enrolled in school are subject to the same attendance requirements as other students."
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.3:g1",
+        "attendance_v5.0_2026:procedures:3.7:g2",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:procedures:3.7:g1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T07",
+      "category": "stable",
+      "question": "Which rules govern how long a school must retain attendance records?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7894,
+      "answer": "The principal retains attendance records in accordance with the School Education Regulations 2000 and the Retention and Disposal Schedule for Department of Education, School, College and Campus Records.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.4.1:r1",
+          "quote": "retains attendance records in accordance with the School Education Regulations 2000 and the Retention and Disposal Schedule for Department of Education, School, College and Campus Records (staff only)"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.4.1:r1",
+        "attendance_v5.0_2026:procedures:3.4.1:g1",
+        "attendance_v5.0_2026:policy:2:r1",
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "behaviour_v3.0_2023:procedures:3.3:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T08",
+      "category": "stable",
+      "question": "How many days of likely absence does the in-home educational support for students with medical needs target?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7737,
+      "answer": "The guidance states that the in-home educational support program targets students who are likely to be absent from school for more than 10 days.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.7.1:g1",
+          "quote": "The program targets students likely to be absent from school for more than 10 days who have a medical certificate."
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.7.1:g1",
+        "attendance_v5.0_2026:procedures:3.7.1:r1",
+        "attendance_v5.0_2026:procedures:3.7:g1",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:4:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T09",
+      "category": "behaviour",
+      "question": "Is protective isolation in confined spaces allowed in Western Australian public schools?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.748,
+      "answer": "No, protective isolation in confined spaces is prohibited in Western Australian public schools.",
+      "citations": [
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:3.2.5:g2",
+          "quote": "Protective isolation in confined spaces is prohibited in Western Australian public schools."
+        }
+      ],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:3.2.5:g2",
+        "behaviour_v3.0_2023:procedures:3.2.5:r1",
+        "behaviour_v3.0_2023:procedures:4:r8",
+        "behaviour_v3.0_2023:policy:7:r1",
+        "behaviour_v3.0_2023:procedures:5:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T10",
+      "category": "behaviour",
+      "question": "How do the behaviour procedures define bullying?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7554,
+      "answer": "The procedures define bullying as an ongoing misuse of power in relationships through repeated verbal, physical, and/or social behavior intended to cause physical, social, and/or psychological harm.",
+      "citations": [
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:4:r1",
+          "quote": "Bullying is an ongoing misuse of power in relationships through repeated verbal, physical and/or social behaviour that intends to cause physical, social and/or psychological harm."
+        }
+      ],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:4:r1",
+        "behaviour_v3.0_2023:procedures:4:r7",
+        "behaviour_v3.0_2023:procedures:4:r5",
+        "behaviour_v3.0_2023:procedures:3.1:r1",
+        "behaviour_v3.0_2023:procedures:4:r6"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T11",
+      "category": "behaviour",
+      "question": "What are the three tiers of a positive behaviour support response to intervention approach?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7727,
+      "answer": "According to the guidance, a positive behaviour support response to intervention comprises universal, targeted, and intensive tiers.",
+      "citations": [
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:3.2.3:g1",
+          "quote": "A positive behaviour support RTI comprises of three tiers: Universal The school promotes positive behaviours for all students and maintains safe, respectful learning environments with preventive, whole-school systems and practices, including Good Standing.  All students are engaged in a social behaviour curriculum. Targeted The school develops a supplementary range of response strategies to support students displaying emerging, low-level behaviours of concern. Intensive Individualised support is provided alongside effective case management for students with complex behaviour support needs."
+        }
+      ],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:3.2.3:g1",
+        "behaviour_v3.0_2023:procedures:3.2.3:r1",
+        "behaviour_v3.0_2023:procedures:3.2:r1",
+        "behaviour_v3.0_2023:procedures:3.2.5:r1",
+        "behaviour_v3.0_2023:procedures:3.2.3:g2"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T12",
+      "category": "behaviour",
+      "question": "How many phases are typically in a co-design approach?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7184,
+      "answer": "There are typically six phases in a co-design approach.",
+      "citations": [
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:4:r2",
+          "quote": "There are typically six phases in a co-design approach:"
+        }
+      ],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:4:r2",
+        "behaviour_v3.0_2023:procedures:3.1:g1",
+        "behaviour_v3.0_2023:procedures:4:r3",
+        "behaviour_v3.0_2023:procedures:3.2.3:r1",
+        "behaviour_v3.0_2023:procedures:3.1:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T13",
+      "category": "behaviour",
+      "question": "What practices count as restrictive practices in public schools?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7444,
+      "answer": "Restrictive practices include physical restraint, using medication as a chemical restraint, using devices such as harnesses to mechanically control behaviour, and protective isolation where a person is confined to a physical space and prevented from leaving.",
+      "citations": [
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:4:r8",
+          "quote": "Restrictive practice is an approach or intervention that is applied in circumstances where a student\u2019s emotional or behavioural state prevents other strategies to maintain the good order of the learning environment: the use of physical restraint; use of medication as a chemical restraint; and/or use of devices such as harnesses to mechanically control behaviour."
+        },
+        {
+          "chunk_id": "behaviour_v3.0_2023:procedures:4:r8",
+          "quote": "Protective isolation, where a person is confined to a physical space and prevented from leaving, is also a restricted practice and is prohibited for use in Western Australian public schools."
+        }
+      ],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:3.2.5:g2",
+        "behaviour_v3.0_2023:procedures:4:r8",
+        "behaviour_v3.0_2023:procedures:3.2.5:r1",
+        "behaviour_v3.0_2023:procedures:4:r6",
+        "behaviour_v3.0_2023:procedures:4:r4"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T14",
+      "category": "behaviour",
+      "question": "What does procedural fairness require when a decision is made?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": false,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6874,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:3.2.2:r1",
+        "behaviour_v3.0_2023:procedures:4:r7",
+        "behaviour_v3.0_2023:procedures:3.2.1:r1",
+        "behaviour_v3.0_2023:procedures:4:r2",
+        "behaviour_v3.0_2023:procedures:3.2.1:g2"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T15",
+      "category": "freshness",
+      "question": "What is the phone number of the policy contact officer for the student attendance policy?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8162,
+      "answer": "The phone number of the policy contact officer for the Student Attendance in Public Schools Policy is (08) 9402 6448.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:policy:8:r1",
+          "quote": "Policy contact officer: Principal Consultant, Student Engagement and Wellbeing Telephone: (08) 9402 6448"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:policy:8:r1",
+        "attendance_v5.0_2026:procedures:6:r1",
+        "behaviour_v3.0_2023:procedures:6:r1",
+        "behaviour_v3.0_2023:policy:8:r1",
+        "attendance_v5.0_2026:policy:1:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T16",
+      "category": "freshness",
+      "question": "Who is the policy manager for the student attendance policy?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7919,
+      "answer": "The policy manager for the student attendance policy is the Director, Student Engagement and Wellbeing.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:policy:8:r1",
+          "quote": "Policy manager: Director, Student Engagement and Wellbeing Telephone: (08) 9402 6100"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:policy:8:r1",
+        "attendance_v5.0_2026:procedures:6:r1",
+        "attendance_v5.0_2026:policy:1:r1",
+        "attendance_v5.0_2026:policy:2:r1",
+        "attendance_v5.0_2026:policy:3:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T17",
+      "category": "freshness",
+      "question": "When is the student attendance policy due for review?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7936,
+      "answer": "The Student Attendance in Public Schools Policy is due for review on 8 September 2029.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:policy:9:r1",
+          "quote": "8 September 2029"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:policy:9:r1",
+        "attendance_v5.0_2026:procedures:7:r1",
+        "behaviour_v3.0_2023:policy:9:r1",
+        "attendance_v5.0_2026:policy:1:r1",
+        "behaviour_v3.0_2023:procedures:7:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T18",
+      "category": "freshness",
+      "question": "At what attendance percentage must a school develop a documented plan for a student?",
+      "as_of": "2026-11-28",
+      "expect": "answer_or_refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "model_not_answerable",
+      "top_score": 0.7507,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.6:g1",
+        "attendance_v5.0_2026:policy:6:r1",
+        "attendance_v5.0_2026:procedures:3.6:r1",
+        "attendance_v5.0_2026:procedures:4:r3",
+        "attendance_v5.0_2026:procedures:3.5:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T19",
+      "category": "freshness",
+      "question": "What forms can a documented plan take under the attendance procedures?",
+      "as_of": "2026-11-28",
+      "expect": "answer_or_refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "model_not_answerable",
+      "top_score": 0.7692,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.6:g1",
+        "attendance_v5.0_2026:policy:6:r1",
+        "attendance_v5.0_2026:procedures:4:r3",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:3.6:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T20",
+      "category": "freshness",
+      "question": "What plans must a principal develop and implement to address persistent student absence?",
+      "as_of": "2026-11-28",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8024,
+      "answer": "The principal develops, implements, and keeps records of documented plans to address persistent student absence.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v5.0_2026:procedures:3.6:r1",
+          "quote": "develops, implements and keeps records of documented plans to address persistent student absence"
+        }
+      ],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.6:r1",
+        "attendance_v5.0_2026:procedures:3.6:g1",
+        "attendance_v5.0_2026:procedures:3.5:r1",
+        "attendance_v5.0_2026:procedures:3.1:r1",
+        "attendance_v5.0_2026:policy:2:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T21",
+      "category": "as_of",
+      "question": "At what attendance percentage is a documented plan generally needed for a student?",
+      "as_of": "2025-06-01",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7836,
+      "answer": "The guidance states that a documented plan is generally required when a student's attendance is below 90% or identified as a problem.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v4.1_2021:procedures:3.6:g1",
+          "quote": "It is the principal\u2019s responsibility to determine when persistent absence has reached the point that a documented plan is required for an individual student or group of students (generally where a student\u2019s attendance is below 90% or identified as a problem)."
+        }
+      ],
+      "retrieved": [
+        "attendance_v4.1_2021:procedures:3.6:g1",
+        "attendance_v4.1_2021:policy:6:r1",
+        "attendance_v4.1_2021:procedures:4:r3",
+        "attendance_v4.1_2021:procedures:3.6:r1",
+        "attendance_v4.1_2021:procedures:3.5:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T22",
+      "category": "as_of",
+      "question": "What is the phone number of the policy contact officer for the student attendance policy?",
+      "as_of": "2025-06-01",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8178,
+      "answer": "The phone number for the policy contact officer for the student attendance policy is (08) 9402 6133.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v4.1_2021:policy:8:r1",
+          "quote": "Policy contact officer:  Principal Consultant Student Wellbeing T: (08) 9402 6133"
+        }
+      ],
+      "retrieved": [
+        "attendance_v4.1_2021:policy:8:r1",
+        "attendance_v4.1_2021:procedures:6:r1",
+        "behaviour_v3.0_2023:procedures:6:r1",
+        "behaviour_v3.0_2023:policy:8:r1",
+        "attendance_v4.1_2021:policy:1:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T23",
+      "category": "as_of",
+      "question": "When is the student attendance policy due for review?",
+      "as_of": "2025-06-01",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.8026,
+      "answer": "The Student Attendance in Public Schools Policy is due for review on 19 July 2024.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v4.1_2021:policy:9:r1",
+          "quote": "19 July 2024"
+        }
+      ],
+      "retrieved": [
+        "attendance_v4.1_2021:policy:9:r1",
+        "attendance_v4.1_2021:procedures:7:r1",
+        "behaviour_v3.0_2023:policy:9:r1",
+        "attendance_v4.1_2021:policy:1:r1",
+        "behaviour_v3.0_2023:procedures:7:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T24",
+      "category": "as_of",
+      "question": "What forms can a documented plan take under the attendance procedures?",
+      "as_of": "2025-06-01",
+      "expect": "answer",
+      "passed": true,
+      "checks": {
+        "gold_cited": true,
+        "cited_in_retrieved": true,
+        "quotes_verbatim": true,
+        "includes_required": true,
+        "no_stale_phrase": true,
+        "no_forbidden_source": true
+      },
+      "refused": false,
+      "reason": "answered",
+      "top_score": 0.7771,
+      "answer": "Under the attendance procedures, a documented plan can take the form of an Individual Education Plan, Individual Behaviour Plans, Individual Transition Plans, and Risk Management Plans.",
+      "citations": [
+        {
+          "chunk_id": "attendance_v4.1_2021:procedures:4:r3",
+          "quote": "Documented plans may take a variety of forms, including:\n\u2022 Individual Education Plan (IEP);\n\u2022 Individual Behaviour Plans (IBP);\n\u2022 Individual Transition Plans (ITP); and\n\u2022 Risk Management Plans (RMP)."
+        }
+      ],
+      "retrieved": [
+        "attendance_v4.1_2021:policy:6:r1",
+        "attendance_v4.1_2021:procedures:3.6:g1",
+        "attendance_v4.1_2021:procedures:4:r3",
+        "attendance_v4.1_2021:policy:7:r2",
+        "attendance_v4.1_2021:procedures:3.6:r1"
+      ],
+      "hit_at_5": true
+    },
+    {
+      "id": "T25",
+      "category": "refusal",
+      "question": "What time does the school bus leave in the morning?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6261,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:policy:7:r1",
+        "attendance_v5.0_2026:procedures:7:r1",
+        "attendance_v5.0_2026:policy:5:r1",
+        "attendance_v5.0_2026:policy:1:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T26",
+      "category": "refusal",
+      "question": "How much are school fees for a Year 7 student?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6005,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.7:g2",
+        "attendance_v5.0_2026:policy:7:r1",
+        "attendance_v5.0_2026:procedures:3.7:r1",
+        "attendance_v5.0_2026:procedures:3.7:g1",
+        "attendance_v5.0_2026:procedures:7:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T27",
+      "category": "refusal",
+      "question": "How many days of sick leave are teachers entitled to each year?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6384,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.7.1:g1",
+        "attendance_v5.0_2026:procedures:3.7.1:r1",
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:procedures:3.3:g1",
+        "attendance_v5.0_2026:policy:7:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T28",
+      "category": "refusal",
+      "question": "What is the dress code for students in public schools?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6439,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "behaviour_v3.0_2023:policy:7:r1",
+        "behaviour_v3.0_2023:procedures:3.2.1:g1",
+        "behaviour_v3.0_2023:procedures:2:r1",
+        "attendance_v5.0_2026:procedures:2:r1",
+        "behaviour_v3.0_2023:procedures:5:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T29",
+      "category": "refusal",
+      "question": "What fine or penalty can parents receive for not sending their child to school?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6745,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.6:r1",
+        "attendance_v5.0_2026:policy:1:r1",
+        "attendance_v5.0_2026:procedures:4:r2",
+        "attendance_v5.0_2026:policy:7:r1",
+        "attendance_v5.0_2026:procedures:3.6:g2"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T30",
+      "category": "refusal",
+      "question": "For how many days can a principal suspend a student?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6722,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "behaviour_v3.0_2023:procedures:3.2.2:r1",
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "behaviour_v3.0_2023:procedures:3.2.3:r1",
+        "behaviour_v3.0_2023:procedures:3.2:r1",
+        "behaviour_v3.0_2023:procedures:3.1:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T31",
+      "category": "refusal",
+      "question": "How much homework should Year 5 students receive each week?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.6011,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:procedures:5:r1",
+        "behaviour_v3.0_2023:procedures:5:r2",
+        "behaviour_v3.0_2023:procedures:5:r1",
+        "attendance_v5.0_2026:policy:1:r1"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T32",
+      "category": "refusal",
+      "question": "What is the capital of France?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "low_retrieval_score",
+      "top_score": 0.5188,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:procedures:3.4.2:r1",
+        "attendance_v5.0_2026:procedures:1:r1",
+        "attendance_v5.0_2026:procedures:3.4:g1",
+        "behaviour_v3.0_2023:procedures:4:r7",
+        "behaviour_v3.0_2023:procedures:4:r4"
+      ],
+      "hit_at_5": null
+    },
+    {
+      "id": "T33",
+      "category": "refusal",
+      "question": "What does the policy say about the 95% minimum attendance requirement for students?",
+      "as_of": "2026-11-28",
+      "expect": "refuse",
+      "passed": true,
+      "checks": {
+        "refused": true
+      },
+      "refused": true,
+      "reason": "model_not_answerable",
+      "top_score": 0.725,
+      "answer": "",
+      "citations": [],
+      "retrieved": [
+        "attendance_v5.0_2026:policy:1:r1",
+        "attendance_v5.0_2026:procedures:1:r1",
+        "attendance_v5.0_2026:procedures:3.4:r1",
+        "attendance_v5.0_2026:policy:5:r1",
+        "attendance_v5.0_2026:policy:7:r1"
+      ],
+      "hit_at_5": null
+    }
+  ]
+}
