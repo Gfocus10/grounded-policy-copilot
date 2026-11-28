@@ -15,6 +15,7 @@ logger = logging.getLogger(__name__)
 
 MAX_CHARS = 1200
 MIN_TAIL_CHARS = 150
+MIN_WRAPPED_HEADING_CHARS = 40
 HEADER_WINDOW = 8
 MIN_BOILERPLATE_PAGES = 3
 MIN_BOILERPLATE_SHARE = 0.4
@@ -81,6 +82,7 @@ class Section:
     body_started: bool = False
     full_title: str = ""
     remainder: str = ""
+    heading_chars: int = 0
 
 
 def split_pages(text: str) -> list[tuple[int, list[str]]]:
@@ -216,8 +218,13 @@ def split_sections(
             short, full, remainder = expand_title(
                 title, toc.get(number_str, ""))
             current = Section(
-                number_str, short, page_no, page_no,
-                full_title=full, remainder=remainder,
+                number_str,
+                short,
+                page_no,
+                page_no,
+                full_title=full,
+                remainder=remainder,
+                heading_chars=len(line.strip()),
             )
             continue
 
@@ -240,6 +247,7 @@ def split_sections(
         if (
             stripped
             and not current.body_started
+            and current.heading_chars >= MIN_WRAPPED_HEADING_CHARS
             and current.title.isupper()
             and stripped.isupper()
             and len(stripped) < 120
