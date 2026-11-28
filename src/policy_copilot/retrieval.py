@@ -64,14 +64,17 @@ def build_filter(parts: list[ActivePart]) -> models.Filter:
 
 
 class Retriever:
-    def __init__(self, today: date | None = None) -> None:
+    def __init__(self, today: date | None = None, client: QdrantClient | None = None) -> None:
         settings = get_settings()
         manifest = Manifest.model_validate_json(
             (settings.data_dir / "sources.json").read_text(encoding="utf-8")
         )
         self.today = today or date.today()
         self.active = active_parts(manifest, self.today)
-        self.client = QdrantClient(path=str(settings.index_dir / "qdrant"))
+        self._owns_client = client is None
+        if client is None:
+            client = QdrantClient(path=str(settings.index_dir / "qdrant"))
+        self.client = client
 
     def __enter__(self) -> "Retriever":
         return self
@@ -80,7 +83,8 @@ class Retriever:
         self.close()
 
     def close(self) -> None:
-        self.client.close()
+        if self._owns_client:
+            self.client.close()
 
     def retrieve(
         self, question: str, top_k: int = 5, include_superseded: bool = False
