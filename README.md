@@ -11,7 +11,7 @@ I built it for the FIP AI-Native EdTech Final Capstone Project Bank (AI Engineer
 | GitHub repository | https://github.com/Gfocus10/grounded-policy-copilot |
 | Demo video (3 to 5 minutes) | TO ADD |
 | Presentation PDF | TO ADD |
-| AI use reflection | docs/AI_USE_REFLECTION.md (TO ADD) |
+| AI use reflection | [docs/AI_USE_REFLECTION.md](docs/AI_USE_REFLECTION.md) | 
 
 ## 1. The problem
 
