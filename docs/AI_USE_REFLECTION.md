@@ -16,9 +16,9 @@ During application testing, I tested the application using my own questions, che
 
 ## Where AI Was Wrong
 
-After test T14 failed, Claude first explained that the definition chunk was being "diluted" across several topics. When we looked at the retrieval output together, the correct chunk was actually the second result, and the best score was just below the cutoff. Since the explanation was not supported by the results, I recorded the cause as untested in the README.
+After test T14 failed, Claude explained it by saying the definition chunk probably matched the question less well because it covers several terms at once, and it stated this as if it were the cause. We never tested that idea. The retrieval output showed the correct chunk was found as the second result, with the best score just below the cutoff, which fits the explanation but does not prove it. I recorded the cause as untested in the README.
 
-The PDF text also had unwanted spaces inside words, such as "P olicy manager", which showed up in the app. Claude fixed this in the display layer only.
+The PDF text also had unwanted spaces inside words, such as "P olicy manager", which showed up in the app. We fixed this in the display layer only.
 
 ## Responsible Use
 
@@ -26,4 +26,4 @@ I used only publicly available policy documents, and the application does not us
 
 ## What I Learned
 
-T14 taught me that retrieving the right passage is not enough, because a refusal threshold can still wrongly block a good question. This is why testing with questions kept separate from the ones used to set the threshold matters. It also showed me why checking quotations and using refusal rules are important in a RAG application.
+T14 taught me that finding the right passage is not enough. The app found the correct passage for that question, but its match score was just under the cutoff, so the app refused to answer a question it could have answered. This is why I tested with questions kept separate from the ones used to set the cutoff: it showed me a weakness that I would not have seen otherwise. The project also showed me why checking quotes and having the app refuse when it is not sure are important in a RAG application.
