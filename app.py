@@ -87,14 +87,17 @@ st.caption(
 )
 st.info("Do not type student names or personal details. Questions are sent to Google's Gemini API.")
 
-question = st.text_area(
-    "Your question",
-    placeholder="e.g. Within how many school days must an explanation of a student's absence be provided?",
-    height=90,
-)
-ask = st.button("Ask", type="primary", disabled=not question.strip())
+with st.form("ask_form"):
+    question = st.text_area(
+        "Your question",
+        placeholder="e.g. Within how many school days must an explanation of a student's absence be provided?",
+        height=90,
+    )
+    ask = st.form_submit_button("Ask", type="primary")
 
-if ask:
+if ask and not question.strip():
+    st.warning("Type a question first.")
+elif ask:
     if st.session_state.asked >= MAX_QUESTIONS_PER_SESSION:
         st.warning(
             f"This demo allows {MAX_QUESTIONS_PER_SESSION} questions per session. Reload the page to start again.")
