@@ -10,7 +10,7 @@ I built it for the FIP AI-Native EdTech Final Capstone Project Bank (AI Engineer
 | Live app | https://grounded-policy-copilot.streamlit.app/ (free hosting: if it is asleep, click the wake up button) |
 | GitHub repository | https://github.com/Gfocus10/grounded-policy-copilot |
 | Demo video (3 to 5 minutes) | TO ADD |
-| Presentation PDF | TO ADD |
+| Presentation PDF | [Grounded_Policy_Copilot.pdf](https://github.com/Gfocus10/grounded-policy-copilot/blob/main/docs/Grounded_Policy_Copilot.pdf) |
 | AI use reflection | [docs/AI_USE_REFLECTION.md](docs/AI_USE_REFLECTION.md) | 
 
 ## 1. The problem
@@ -62,7 +62,7 @@ Cleaning:
 
 Assumptions:
 
-1. The version and effective date in the manifest are the ones printed on each PDF.
+1. The version and effective date in the manifest (data/sources.json) are the ones printed on each PDF. They were written into the file by hand and are not read automatically from the PDFs, so a wrong entry would give wrong freshness.
 2. A document is in force from its effective date until a newer version of the same policy part has an effective date on or before the chosen day.
 3. Page numbers shown by the app are PDF file pages, not the printed page numbers.
 4. I did not check the Department's terms for redistributing the PDFs. They are in the repository so the project can be reproduced, and they remain the Department's documents.
@@ -194,7 +194,8 @@ What the evaluation does not show:
 9. The live app depends on free tiers: the Gemini model returned a temporary 503 error during my testing, and the free Streamlit app sleeps when unused.
 10. Answer wording varies slightly between runs even at temperature 0.
 11. extract.py has no OCR and no per file error handling, so it only works on PDFs with a text layer.
-12. Only Western Australian documents are covered. I did not test with real users.
+12. Only Western Australian documents are covered.
+13. The app cannot answer questions about the documents themselves, such as the title, the version history or the issuing department. It only holds the policy text, and it refuses these questions.
 
 ## 12. Repository layout
 
