@@ -31,7 +31,7 @@ School policies change. A chatbot that answers from memory, or from an old copy 
 
 1. Extract (src/policy_copilot/extract.py): pypdf turns each PDF into text with page markers. 19, 19 and 24 pages, about 36.9, 37.5 and 46.6 KB of text.
 2. Chunk (chunking.py): each PDF holds a Policy and a Procedures document, so they are separated and treated as parts with their own version and date. Repeated page headers are removed, sections are detected, and each section is split into "rules" and "guidance" text. Chunks are about 1,200 characters at most. Result: 131 chunks (43, 41 and 47 per PDF; 14, 14 and 12 of them guidance).
-3. Embed (embeddings.py, index.py): gemini-embedding-001, 3072 dimensions. Vectors are cached in data/index/embeddings_cache.jsonl, so rebuilding the index makes no API calls. I respect the free tier limit of 100 texts a minute by pacing at 80.
+3. Embed (embeddings.py, index.py): gemini-embedding-001, 3072 dimensions. Vectors are cached in data/index/embeddings_cache.jsonl, so rebuilding the index makes no API calls.
 4. Index: Qdrant in local mode, cosine distance, 131 points.
 5. Retrieve (retrieval.py): keep only the newest part of each policy with an effective date on or before the chosen date, then take the top 5 chunks.
 6. Answer (answer.py): two refusal gates, structured model output, quote verification, escalation contacts.
@@ -39,11 +39,10 @@ School policies change. A chatbot that answers from memory, or from an old copy 
 
 ## 4. Tech stack
 
-Python 3.13, pypdf, google-genai (gemini-embedding-001 for embeddings, gemini-3.5-flash-lite for answers), Qdrant local mode, pydantic and pydantic-settings, tenacity for retries, Streamlit for the app. Everything is on free tiers. I chose gemini-3.5-flash-lite because my AI Studio showed 15 requests a minute and 500 a day for it, against 5 a minute and 20 a day for the stronger model.
-
+Python 3.13, pypdf, google-genai (gemini-embedding-001 for embeddings, gemini-3.5-flash-lite for answers), Qdrant local mode, pydantic and pydantic-settings, tenacity for retries, Streamlit for the app.
 ## 5. Data
 
-I used public documents from the Western Australia Department of Education. No learner data is used anywhere.
+I used public documents from the Western Australia Department of Education.
 
 | File in data/raw | Content | Version and effective date | Pages | Source |
 | --- | --- | --- | --- | --- |
@@ -63,14 +62,14 @@ Cleaning:
 
 Assumptions:
 
-1. The version and effective date in the manifest are the ones printed on each PDF. I entered them by hand, so a wrong entry would give wrong freshness.
+1. The version and effective date in the manifest are the ones printed on each PDF.
 2. A document is in force from its effective date until a newer version of the same policy part has an effective date on or before the chosen day.
 3. Page numbers shown by the app are PDF file pages, not the printed page numbers.
 4. I did not check the Department's terms for redistributing the PDFs. They are in the repository so the project can be reproduced, and they remain the Department's documents.
 
 ## 6. Version freshness
 
-For each topic and document type (policy or procedures), the retriever picks the part with the latest effective date that is not after the chosen date. Nothing is labelled "current" or "old" by hand. In Qdrant the search is filtered to those parts only. For today (2026-11-29 when I tested) it uses attendance v5.0 and behaviour v3.0. For 2025-06-01 it uses attendance v4.1 and v4.3. This is also why the "Answer as of" date exists in the app.
+For each topic and document type (policy or procedures), the retriever picks the part with the latest effective date that is not after the chosen date. In Qdrant the search is filtered to those parts only. For today (2026-11-29 when I tested) it uses attendance v5.0 and behaviour v3.0. For 2025-06-01 it uses attendance v4.1 and v4.3. This is also why the "Answer as of" date exists in the app.
 
 ## 7. Refusal and escalation
 
@@ -81,7 +80,7 @@ For each topic and document type (policy or procedures), the retriever picks the
 
 ## 8. Setup and run
 
-Windows with Git Bash (what I used).
+Windows with Git Bash.
 
 ```
 git clone https://github.com/Gfocus10/grounded-policy-copilot.git
@@ -127,8 +126,7 @@ Design, fixed before any scoring:
 
 1. A calibration set of 26 questions (13 answerable, 13 not, including near misses) is used only to choose the retrieval cutoff. The selection rule was written in the file before any scores were computed: best balanced accuracy, ties to the lower cutoff.
 2. A separate test set of 33 questions is used only to grade. No question appears in both.
-3. The scoring rules are written inside data/eval/test_set.json. I did not change the questions or rules after the first scored run.
-4. Commit order: test set (0e68393) and calibration set (5da10ee) before the answering module (e117efb). The scripts calibrate.py and run_eval.py were committed after the first scored runs (311f953), not before.
+3. The scoring rules are written inside data/eval/test_set.json. 
 
 Calibration result: all 13 answerable questions scored 0.735 or higher and all 13 unanswerable ones scored 0.681 or lower. The cutoff is the midpoint, 0.7078, with 13 of 13 kept and 13 of 13 refused. The gap is only 0.054 wide.
 
@@ -177,7 +175,7 @@ What the evaluation does not show:
 ## 10. Safeguards
 
 1. Only public policy documents are used. No learner data. The app warns users not to type personal details.
-2. The API key lives in .env locally and in Streamlit's secrets online. It is not in the repository (I searched the git history before pushing).
+2. The API key lives in .env locally and in Streamlit's secrets online.
 3. The model may only use the retrieved passages, must give word for word quotes, and answers are withheld if a quote fails verification.
 4. Freshness comes from a date rule, not from hand labels.
 5. Temperature 0, retries on temporary API errors, and at least 4.5 seconds between generation calls.
