@@ -9,7 +9,7 @@ I built it for the FIP AI-Native EdTech Final Capstone Project Bank (AI Engineer
 | --- | --- |
 | Live app | https://grounded-policy-copilot.streamlit.app/ (free hosting: if it is asleep, click the wake up button) |
 | GitHub repository | https://github.com/Gfocus10/grounded-policy-copilot |
-| Demo video (3 to 5 minutes) | TO ADD |
+| Demo video (3 to 5 minutes) | [Watch the demo on Loom](https://www.loom.com/share/0e52737720a24e08be586951d4d94d5a) |
 | Presentation PDF | [Grounded_Policy_Copilot.pdf](https://github.com/Gfocus10/grounded-policy-copilot/blob/main/docs/Grounded_Policy_Copilot.pdf) |
 | AI use reflection | [docs/AI_USE_REFLECTION.md](docs/AI_USE_REFLECTION.md) | 
 
