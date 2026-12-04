@@ -183,7 +183,7 @@ What the evaluation does not show:
 
 ## 11. Limitations
 
-1. The retrieval cutoff has thin margins. T14 was refused wrongly, and in a manual try-out a correct question scored only 0.724, just above the cutoff. Short definition style questions may be refused wrongly.
+1. The retrieval cutoff has thin margins, and short questions fall inside them. In the app, "Define community" (score 0.693) and "What do education regions and statewide services do" (0.682) were refused, although the answers are in the PDF and the text is in the chunk files. The same two topics asked as full sentences naming the policy were answered, at 0.767 and 0.780. The calibration set separated answerable from unanswerable questions with a gap of 0.054, but its questions were written as full sentences, so short questions from real users are not covered by that gap. T14 is another example. I suspect that a definitions section holding several terms in one chunk also lowers the score for a single term, but I have not tested this.
 2. A score cutoff cannot catch near misses (documents that mention a topic without answering it). Those rely on the model's flag, which the test exercised on only 3 questions (T18, T19, T33).
 3. The system can only answer or escalate. It cannot say "this is not specified". For T18 a better reply would be that the current policy gives no percentage.
 4. Behaviour v3.0 passed its review date (17 July 2026), so a newer version may exist. I only have one behaviour version, so freshness was tested on attendance only.
@@ -196,6 +196,7 @@ What the evaluation does not show:
 11. extract.py has no OCR and no per file error handling, so it only works on PDFs with a text layer.
 12. Only Western Australian documents are covered.
 13. The app cannot answer questions about the documents themselves, such as the title, the version history or the issuing department. It only holds the policy text, and it refuses these questions.
+14. Answers can be too short. When asked to "explain documented plan and list the variety of forms it can take", the app answered with only the summary sentence and did not list the forms, although the list is in the PDF. The instructions push the model towards short answers and minimal quotes, and format requests such as bullet lists are not followed.
 
 ## 12. Repository layout
 
